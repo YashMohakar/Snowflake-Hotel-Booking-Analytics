@@ -296,9 +296,9 @@ It also includes two monthly trend visualizations:
 
 These visualizations help users understand overall booking activity and observe trends over time.
 
-![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143453.png)
-![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143530.png)
-![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143539.png)
+![Hotel Booking Overview & Trend Analysis](https://github.com/YashMohakar/Snowflake-Hotel-Booking-Analytics/blob/main/Dashboard/screenshoots/Screenshot%202026-12-28%20143453.png)
+![Hotel Booking Overview & Trend Analysis](https://github.com/YashMohakar/Snowflake-Hotel-Booking-Analytics/blob/main/Dashboard/screenshoots/Screenshot%202026-12-28%20143530.png)
+![Hotel Booking Overview & Trend Analysis](https://github.com/YashMohakar/Snowflake-Hotel-Booking-Analytics/blob/main/Dashboard/screenshoots/Screenshot%202026-12-28%20143539.png?raw=true)
 
 ### 2. 📈 Hotel Booking Business Analysis
 
@@ -311,12 +311,12 @@ Compares the five highest-ranking hotel cities based on aggregated booking amoun
 **📋 Booking Status Analysis**
 
 Displays the distribution of booking statuses, including Confirmed, Cancelled, and No-Show bookings. It provides an overview of booking outcomes.
-![Hotel Booking status](Dashboard/screenshoots/Screenshot 2026-12-28 143556.png)
+![Hotel Booking status](https://github.com/YashMohakar/Snowflake-Hotel-Booking-Analytics/blob/main/Dashboard/screenshoots/Screenshot%202026-12-28%20143556.png?raw=true)
 **🛏️ Bookings by Room Type**
 
 Compares booking volumes across Deluxe, Suite, and Standard room categories. It helps understand the distribution of bookings among different room types.
 
-![Hotel Booking Business Analysis_by_Roomtype](Dashboard/screenshoots/Screenshot 2026-12-28 143613.png)
+![Hotel Booking Business Analysis_by_Roomtype](https://github.com/YashMohakar/Snowflake-Hotel-Booking-Analytics/blob/main/Dashboard/screenshoots/Screenshot%202026-12-28%20143613.png?raw=true)
 
 ---
 
@@ -329,7 +329,7 @@ Final-Year Engineering Student | Aspiring Data Engineer
 Interested in building data pipelines, working with cloud data warehouses, and transforming raw data into meaningful business insights.
 
 📌 **GitHub:** [Yash Mohakar](https://github.com/YashMohakar)
-📌 **linkedin:** [Yash Mohakar]([https://github.com/YashMohakar](https://www.linkedin.com/in/yash-mohakar-a72424291/))
+📌 **linkedin:** [Yash Mohakar](https://www.linkedin.com/in/yash-mohakar-a72424291/)
 📌 **Email:** [yashmohakar02@gmail.com](mailto:yashmohakar02@gmail.com)
 
 ---
