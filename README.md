@@ -248,23 +248,23 @@ Hotel-Booking-Data-Analysis/
 ├── dataset/
 │   └── hotel_bookings_raw.csv
 │
-├── data_cleaning/
-│   └── data_cleaning.sql
+├── Data_Processing/
+│   └── Hotel_booking_analysis.sql
 │
-├── visualization/
-│   ├── visualization_queries.sql
+├── Dashboard/
+│   ├── Dashboard_queries.sql
 │   ├── Hotel_Booking_Dashboard.pdf
-│   ├── dashboard_overview.png
-│   └── dashboard_analysis.png
+│   ├── Screenshots
+│  
 │
 └── README.md
 ```
 
 | Folder / File | Description |
 |---|---|
-| 📂 `dataset/` | Contains the original raw CSV dataset |
-| 📂 `data_cleaning/` | Contains SQL queries for data cleaning and transformation |
-| 📂 `visualization/` | Contains dashboard SQL queries, PDF, and screenshots |
+| 📂 `Dataset/` | Contains the original raw CSV dataset |
+| 📂 `Data_Processing/` | Contains SQL queries for data cleaning and transformation |
+| 📂 `Dashboard/` | Contains dashboard SQL queries, PDF, and screenshots |
 | 📄 `README.md` | Project documentation |
 
 ## 🚀 Future Enhancements
@@ -296,7 +296,9 @@ It also includes two monthly trend visualizations:
 
 These visualizations help users understand overall booking activity and observe trends over time.
 
-![Hotel Booking Overview & Trend Analysis](visualization/dashboard_overview.png)
+![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143453.png)
+![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143530.png)
+![Hotel Booking Overview & Trend Analysis](Dashboard/screenshoots/Screenshot 2026-12-28 143539.png)
 
 ### 2. 📈 Hotel Booking Business Analysis
 
@@ -309,12 +311,12 @@ Compares the five highest-ranking hotel cities based on aggregated booking amoun
 **📋 Booking Status Analysis**
 
 Displays the distribution of booking statuses, including Confirmed, Cancelled, and No-Show bookings. It provides an overview of booking outcomes.
-
+![Hotel Booking status](Dashboard/screenshoots/Screenshot 2026-12-28 143556.png)
 **🛏️ Bookings by Room Type**
 
 Compares booking volumes across Deluxe, Suite, and Standard room categories. It helps understand the distribution of bookings among different room types.
 
-![Hotel Booking Business Analysis](visualization/dashboard_analysis.png)
+![Hotel Booking Business Analysis_by_Roomtype](Dashboard/screenshoots/Screenshot 2026-12-28 143613.png)
 
 ---
 
@@ -327,6 +329,8 @@ Final-Year Engineering Student | Aspiring Data Engineer
 Interested in building data pipelines, working with cloud data warehouses, and transforming raw data into meaningful business insights.
 
 📌 **GitHub:** [Yash Mohakar](https://github.com/YashMohakar)
+📌 **linkedin:** [Yash Mohakar]([https://github.com/YashMohakar](https://www.linkedin.com/in/yash-mohakar-a72424291/))
+📌 **Email:** [yashmohakar02@gmail.com](mailto:yashmohakar02@gmail.com)
 
 ---
 
